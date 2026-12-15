@@ -11,4 +11,7 @@ This is a player, not a service: no channels are included — you need your own 
 
 [Политика конфиденциальности / Privacy Policy](PRIVACY.md)
 
+Демо-плейлист с открытыми тестовыми потоками / Demo playlist with open test streams:
+`https://raw.githubusercontent.com/dayavacorp/dayava-iptv-releases/main/demo.m3u`
+
 © Meteoric Potential Unipessoal Lda
